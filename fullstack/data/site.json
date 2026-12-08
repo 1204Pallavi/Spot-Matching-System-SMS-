@@ -1,0 +1,150 @@
+{
+  "shop": "https://www.spot-nordic.com/shop/",
+  "email": "support@spotmatchingsystem.com",
+  "creditName": "Zeta Ai Labs Pvt Ltd",
+  "creditUrl": "https://www.zetaailabs.com/",
+  "menu": [
+    {
+      "t": "Home",
+      "h": "/"
+    },
+    {
+      "t": "What is SMS?",
+      "h": "/what"
+    },
+    {
+      "t": "Colour systems",
+      "h": "/systems"
+    },
+    {
+      "t": "For you",
+      "h": "#",
+      "c": [
+        {
+          "t": "SMS READY overview",
+          "h": "/ready"
+        },
+        {
+          "t": "Designers",
+          "h": "/designers"
+        },
+        {
+          "t": "Brand owners",
+          "h": "/brands"
+        },
+        {
+          "t": "Agencies (P43)",
+          "h": "/agencies"
+        },
+        {
+          "t": "Print shops (P45)",
+          "h": "/printshops"
+        },
+        {
+          "t": "Manufacturers",
+          "h": "/manufacturers"
+        },
+        {
+          "t": "SMS READY Expert (P21)",
+          "h": "/training"
+        }
+      ]
+    },
+    {
+      "t": "Sustainability",
+      "h": "/eco"
+    },
+    {
+      "t": "Articles & Webinars",
+      "h": "/articles"
+    },
+    {
+      "t": "Support / FAQ",
+      "h": "/faq"
+    },
+    {
+      "t": "Contact",
+      "h": "/contact"
+    },
+    {
+      "t": "Shop",
+      "h": "/shop",
+      "cls": "nav-shop"
+    }
+  ],
+  "footer": [
+    {
+      "t": "Shop",
+      "l": [
+        {
+          "t": "All SMS products",
+          "h": "/shop"
+        },
+        {
+          "t": "SMS READY Expert",
+          "h": "/training"
+        },
+        {
+          "t": "Agency certification",
+          "h": "/agencies"
+        }
+      ]
+    },
+    {
+      "t": "Resources",
+      "l": [
+        {
+          "t": "Articles & Webinars",
+          "h": "/articles"
+        },
+        {
+          "t": "SMS News",
+          "h": "/news"
+        },
+        {
+          "t": "FAQ",
+          "h": "/faq"
+        },
+        {
+          "t": "SMS vs Pantone",
+          "h": "/pantone"
+        },
+        {
+          "t": "SMS catalog (PDF)",
+          "h": "https://www.spotmatchingsystem.com/SMS_catalog_Euro.pdf",
+          "x": 1
+        }
+      ]
+    },
+    {
+      "t": "Company",
+      "l": [
+        {
+          "t": "About",
+          "h": "/about"
+        },
+        {
+          "t": "Contact",
+          "h": "/contact"
+        },
+        {
+          "t": "About this website",
+          "h": "/website"
+        },
+        {
+          "t": "Privacy Policy",
+          "h": "/privacy"
+        },
+        {
+          "t": "Terms of Use",
+          "h": "/terms"
+        },
+        {
+          "t": "LinkedIn",
+          "h": "https://www.linkedin.com/company/spot-matching-system/",
+          "x": 1
+        }
+      ]
+    }
+  ]
+}

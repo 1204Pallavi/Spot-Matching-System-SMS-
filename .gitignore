@@ -1,0 +1,8 @@
+fullstack/data/messages.json
+fullstack/data/*.bak
+fullstack/data/*.tmp
+fullstack/.env
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
