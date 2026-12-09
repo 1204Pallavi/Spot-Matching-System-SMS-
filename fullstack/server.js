@@ -63,7 +63,6 @@ function layout(site, pg, cur, base) {
 <nav id="nav"><ul class="menu">${site.menu.map(m => menuLi(m, cur)).join('')}</ul></nav>
 <button id="theme" aria-label="Toggle light/dark theme">&#9728;</button><button id="menu-toggle" aria-label="Menu">&#9776;</button></header>
 <main id="app" class="site-main"><div class="fade" data-p="${esc(pg.id)}" data-t="${esc(pg.title)}">${pg.html}</div></main>
-<section class="why-img"><img src="/assets/why-choose-sms.png" alt="Why choose SMS? 3C cross-media colour consistency, no proprietary inks or subscriptions, accurate on all calibrated screens, built for global ISO printing standards, future-proof for modern branding" width="425" height="328" loading="lazy"></section>
 <section class="cta"><h2>Ready to Standardize Your Colour Workflow?</h2><p>Join the global network of SMS READY professionals. Equip your team with the tools to achieve total colour predictability.</p><a class="btn" href="${esc(site.shop)}" target="_blank" rel="noopener">Browse Store</a><a class="btn o" href="/contact">Contact Sales</a></section>
 <footer id="foot"><div class="fg"><div><b class="fl">SPOT-NORDIC</b><p>Developer of the Spot Matching System&reg;. Predictable colour across print, web, mobile and real screens.</p></div>
 ${site.footer.map(c => `<div><h4>${esc(c.t)}</h4><ul class="menu">${c.l.map(l => `<li><a href="${esc(l.h)}"${l.x ? ' target="_blank" rel="noopener"' : ''}>${esc(l.t)}</a></li>`).join('')}</ul></div>`).join('')}</div>
