@@ -1,4 +1,0 @@
-.env
-data/*.bak
-data/*.tmp
-node_modules
