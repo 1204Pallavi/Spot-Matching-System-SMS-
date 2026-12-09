@@ -1,4 +1,3 @@
-<section class="why-img"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/why-choose-sms.png" alt="Why choose SMS? 3C cross-media colour consistency, no proprietary inks or subscriptions, accurate on all calibrated screens, built for global ISO printing standards, future-proof for modern branding" width="425" height="328" loading="lazy"></section>
 <section class="cta"><h2>Ready to Standardize Your Colour Workflow?</h2><p>Join the global network of SMS READY professionals. Equip your team with the tools to achieve total colour predictability.</p><a class="btn" href="<?php echo esc_url(SMS_SHOP); ?>" target="_blank" rel="noopener">Browse Store</a><a class="btn o" href="<?php echo esc_url(home_url('/contact/')); ?>">Contact Sales</a></section>
 <footer id="foot"><div class="fg">
 <div><b class="fl">SPOT-NORDIC</b><p>Developer of the Spot Matching System&reg;. Predictable colour across print, web, mobile and real screens.</p></div>
