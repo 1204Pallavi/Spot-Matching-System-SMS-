@@ -11,7 +11,13 @@
 
 <!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Explore the SMS systems</h2><!-- /wp:heading -->
 
-<!-- wp:group {"className":"grid"} --><div class="wp-block-group grid"><!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS Standard (P20)</h3><!-- /wp:heading -->
+<!-- wp:group {"className":"grid"} --><div class="wp-block-group grid"><!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS ECO (P20e)</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Earthy colours for off-white, recycled and uncoated paper, newspapers (ISO 12647-3) as well as web and TV.</p><!-- /wp:paragraph -->
+
+<!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20e-v7-eco-version-2-607-labelled-sms-colours-for-professional-design-srgb-format/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
+
+<!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS Standard (P20)</h3><!-- /wp:heading -->
 
 <!-- wp:paragraph --><p>Natural, balanced colours for web, TV and CMYK print on coated and uncoated paper. Perfect for most brands.</p><!-- /wp:paragraph -->
 
@@ -22,12 +28,6 @@
 <!-- wp:paragraph --><p>Standard colours with reduced gamut for laptop displays (≈60% sRGB / 45% NTSC) – your customers see the right colour.</p><!-- /wp:paragraph -->
 
 <!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20o-v7-standard-version-home-office/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
-
-<!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS ECO (P20e)</h3><!-- /wp:heading -->
-
-<!-- wp:paragraph --><p>Earthy colours for off-white, recycled and uncoated paper, newspapers (ISO 12647-3) as well as web and TV.</p><!-- /wp:paragraph -->
-
-<!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20e-v7-eco-version-2-607-labelled-sms-colours-for-professional-design-srgb-format/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
 
 <!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS MAX (P20x)</h3><!-- /wp:heading -->
 
@@ -63,41 +63,43 @@
 <!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>3C: Cross-Media Colour Consistency</li><!-- /wp:list-item --><!-- wp:list-item --><li>No proprietary inks or subscriptions</li><!-- /wp:list-item --><!-- wp:list-item --><li>Accurate on all calibrated screens</li><!-- /wp:list-item --><!-- wp:list-item --><li>Built for global ISO printing standards</li><!-- /wp:list-item --><!-- wp:list-item --><li>Future-proof for modern branding</li><!-- /wp:list-item --></ul><!-- /wp:list -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>101</wp:post_id><wp:post_date><![CDATA[2026-10-14 12:00:00]]></wp:post_date><wp:post_date_gmt><![CDATA[2026-10-14 12:00:00]]></wp:post_date_gmt><wp:post_modified><![CDATA[2026-10-14 12:00:00]]></wp:post_modified><wp:post_modified_gmt><![CDATA[2026-10-14 12:00:00]]></wp:post_modified_gmt><wp:comment_status><![CDATA[closed]]></wp:comment_status><wp:ping_status><![CDATA[closed]]></wp:ping_status><wp:post_name><![CDATA[what]]></wp:post_name><wp:status><![CDATA[publish]]></wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type><![CDATA[page]]></wp:post_type><wp:post_password><![CDATA[]]></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
 <item><title><![CDATA[Colour systems]]></title><link>https://example.com/102/</link><pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate><dc:creator><![CDATA[admin]]></dc:creator><guid isPermaLink="false">https://example.com/?page_id=102</guid><description></description><content:encoded><![CDATA[<!-- wp:heading {"level":1} --><h1 class="wp-block-heading">SMS v7 colour systems</h1><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>All six systems contain 2,607 colours.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Each colour palette contains 2,607 colours optimized for commercial reproduction and publication to universal standards.</p><!-- /wp:paragraph -->
 
-<!-- wp:group {"className":"grid"} --><div class="wp-block-group grid"><!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS Standard (P20)</h3><!-- /wp:heading -->
+<!-- wp:group {"className":"grid"} --><div class="wp-block-group grid"><!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS ECO (P20e)</h3><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>Natural, balanced colours for web, TV and CMYK print on coated and uncoated paper. Perfect for most brands.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Earthy and supernatural colours suited for web (sRGB), Television (Rec709) and CMYK printing to ISO 12647 standards on just about any substrate, including newspaper printing. ECO colours are subtle enough to display correctly on screens that only cover about 45% NTSC/60% sRGB, which is quite common.</p><!-- /wp:paragraph -->
+
+<!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20e-v7-eco-version-2-607-labelled-sms-colours-for-professional-design-srgb-format/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
+
+<!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS Standard (P20)</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The original SMS colour palette. Natural, balanced colours suited for web, Television and CMYK printing to ISO 12647 standards on both white, coated and uncoated paper. Ideal for most brands, companies and institutions that don't require super vibrant colours.</p><!-- /wp:paragraph -->
 
 <!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20-v7-standard-version-2-607-labelled-sms-colours-for-professional-design-srgb-format/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
 
 <!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Standard Home &amp; Office (P20o)</h3><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>Standard colours with reduced gamut for laptop displays (≈60% sRGB / 45% NTSC) – your customers see the right colour.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>A special variation of our Standard colours (P20) with slightly reduced gamut to enable correct colour viewing on screens that only display 45% NTSC/approx. 60% sRGB. Suited for brands seeking to display their true SMS colours online for as many customers as possible.</p><!-- /wp:paragraph -->
 
 <!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20o-v7-standard-version-home-office/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
 
-<!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS ECO (P20e)</h3><!-- /wp:heading -->
-
-<!-- wp:paragraph --><p>Earthy colours for off-white, recycled and uncoated paper, newspapers (ISO 12647-3) as well as web and TV.</p><!-- /wp:paragraph -->
-
-<!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20e-v7-eco-version-2-607-labelled-sms-colours-for-professional-design-srgb-format/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
-
 <!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS MAX (P20x)</h3><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>Vivid colours for coated print, packaging, signage, web and TV. Not for uncoated paper.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Vivid colours suited for web, Television and CMYK printing to ISO 12647 standards on white, coated substrates. A good choice for packaging brands that only print on coated substrates.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>SMS Upstream MAX(x) Publisher produces SMS MAX images and is delivered with a copy of the SMS MAX colour palette for 360° asset management for all media.</p><!-- /wp:paragraph -->
 
 <!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20x-v7-max-version-2-607-labelled-sms-colours-for-professional-design-srgb-format/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
 
 <!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">MAX Home &amp; Office (P20xo)</h3><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>MAX colours with reduced gamut for low-gamut customer displays.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>A special variation of our MAX colours (P20x) with slightly reduced gamut to enable correct colour viewing on screens that only display 45% NTSC/approx. 60% sRGB. Suited for brands seeking to display their true SMS colours online for as many customers as possible.</p><!-- /wp:paragraph -->
 
 <!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20xo-max-v7-home-office-2-607-fixed-colours-for-professional-design/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->
 
 <!-- wp:group {"className":"card"} --><div class="wp-block-group card"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">SMS SuperMAX (P20sx)</h3><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>Super-vivid colours for Extended Gamut printing (FOGRA59, CRPC7, XCMYK, CMYKOGV), web and TV. Not for uncoated paper.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Super vivid colours suited for web, Television and Extended Gamut CMYK printing on white, coated substrates. A good choice for packaging brands that only print on coated substrates and have access to print shops capable of printing to extended gamut standards.</p><!-- /wp:paragraph -->
 
 <!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.spot-nordic.com/shop/product/p20sx-v7-supermax-version-2-607-labelled-sms-colours-for-professional-design-srgb-format/" target="_blank" rel="noreferrer noopener">Buy →</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group --></div><!-- /wp:group -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded><wp:post_id>102</wp:post_id><wp:post_date><![CDATA[2026-10-14 12:00:00]]></wp:post_date><wp:post_date_gmt><![CDATA[2026-10-14 12:00:00]]></wp:post_date_gmt><wp:post_modified><![CDATA[2026-10-14 12:00:00]]></wp:post_modified><wp:post_modified_gmt><![CDATA[2026-10-14 12:00:00]]></wp:post_modified_gmt><wp:comment_status><![CDATA[closed]]></wp:comment_status><wp:ping_status><![CDATA[closed]]></wp:ping_status><wp:post_name><![CDATA[systems]]></wp:post_name><wp:status><![CDATA[publish]]></wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>0</wp:menu_order><wp:post_type><![CDATA[page]]></wp:post_type><wp:post_password><![CDATA[]]></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
 <item><title><![CDATA[SMS READY]]></title><link>https://example.com/103/</link><pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate><dc:creator><![CDATA[admin]]></dc:creator><guid isPermaLink="false">https://example.com/?page_id=103</guid><description></description><content:encoded><![CDATA[<!-- wp:heading {"level":1} --><h1 class="wp-block-heading">SMS READY</h1><!-- /wp:heading -->
